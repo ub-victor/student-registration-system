@@ -5,7 +5,6 @@
 
 # IDE files
 /.idea/
-/.vscode/
 *.iml
 
 # OS files
@@ -16,9 +15,13 @@ Thumbs.db
 *.log
 
 # Environment files
-.env
-.env.*
 
 # Spring Boot
 application-*.properties
 !application.properties
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
